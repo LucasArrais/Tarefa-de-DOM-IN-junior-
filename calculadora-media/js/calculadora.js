@@ -29,7 +29,7 @@ function calcularMedia() {
 }
   const media = soma / notas.length;
   spanMedia.textContent = media.toFixed(2);
-  if (media >= 7) {
+  if (media >= 6) {
     spanStatus.textContent = "Aprovado";
     spanStatus.style.color = "green";
   } else if (media >= 5) {
